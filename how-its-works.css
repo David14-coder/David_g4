@@ -1494,9 +1494,6 @@ span{
         flex-wrap: wrap;
         margin-left: 5px;
     }
-    .footer-link h4{
-        /* background: yellow; */
-    }
     .footer-link{
         display: flex;
         gap: 25px;
@@ -1928,7 +1925,7 @@ span{
     }
     .footer-link h4{
         width: 80px;
-        background: red;
+        /* background: red; */
     }
     .icons{
         display: flex;
