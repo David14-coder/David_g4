@@ -72,7 +72,7 @@ nav{
     padding: 40px;
     z-index: 1000;
     /* margin-top: 10px; */
-    }
+}
 .btn{
     /* margin-top: 20px; */
     /* margin-left: 50px; */
@@ -117,10 +117,6 @@ nav{
 }
 .login{
     margin-bottom: 5px;
-    /* padding-left: 30px; */
-    /* padding-right: 30px; */
-    /* border: brown 1px solid; */
-    /* border-radius: 10px; */
     text-align: center;
     display: flex;
     align-items: center;
@@ -265,11 +261,6 @@ li {
     flex-direction: column;
     gap: 15px;
 }
-/* .btn-selling{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-} */
 .selling-btn{
     background: rgb(89, 11, 76);
     margin-left: 500px;
@@ -545,9 +536,6 @@ span{
     flex-direction: column;
     /* gap: 20px; */
 }
-/* .currency-box select{
-    flex: 1;
-} */
 .currency-div{
     display: flex;
     align-items: center;
@@ -847,14 +835,9 @@ span{
         margin-top: 30px;
         /* background: green; */
     }
-    /* .how{
-        background: blue;
-        width: 5px;
-    }  */
     ul{
        display: flex;
        justify-content: flex-start;
-       /* margin-left: -300px; */
        /* background: red; */
        width: 65%;
        /* margin-top: -20px; */
@@ -930,9 +913,6 @@ span{
     .selling-btn{
         margin-left: 300px;
     }
-    .third-hero{
-        /* background: yellow; */
-    }
     .cube{
         margin-left: 78%;
     }
@@ -979,16 +959,10 @@ span{
         margin-left: 350px;
         margin-top: -265px;
     }
-    .payment66{
-        /* background: red; */
-    }
     .payment7{
         /* background: red; */
         margin-top: -70px;
         margin-right: 25px;
-    }
-    .paypal{
-        /* width: 60%; */
     }
     .fifth-hero{
         height: auto;
@@ -1213,10 +1187,6 @@ span{
     .digital-products img{
         width: 45px;
         flex-shrink: 0;
-    }
-    .logo-div{
-        /* background: blue; */
-        /* width: 100%; */
     }
     .paypal{
         /* background: red; */
@@ -1661,10 +1631,6 @@ span{
     .digital-products img{
         width: 45px;
         flex-shrink: 0;
-    }
-    .logo-div{
-        /* background: blue; */
-        /* width: 100%; */
     }
     .paypal{
         /* background: red; */
@@ -2128,11 +2094,6 @@ span{
         width: 89%;
         margin-left: 20px;
     }
-    .logo-div{
-        /* padding: 0px 24px; */
-        /* background: blue; */
-        /* width: 100%; */
-    }
     .paypal{
         /* background: red; */
         width: 70%;
@@ -2319,7 +2280,6 @@ span{
         display: flex;
         flex-wrap: wrap;
         gap: 40px;
-        /* margin-left: 10px; */
     }
     .footer-link h4{
         width: 60%;
@@ -2343,9 +2303,7 @@ span{
     .footer-link{
         display: flex;
         gap: 20px;
-        /* flex-direction: column; */
         flex-wrap: wrap;
-        /* background: green; */
         margin-left: 10px;
         width: 115px;
     }
